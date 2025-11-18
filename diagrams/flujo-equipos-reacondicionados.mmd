@@ -1,6 +1,13 @@
 flowchart TD
-  "Definición de modalidades reacondicionados" --> "Carga / selección de equipos"
-  "Carga / selección de equipos" --> "Clasificación y reglas comerciales"
-  "Clasificación y reglas comerciales" --> "Actualización en RA (BSCS) y sistemas relacionados"
-  "Actualización en RA (BSCS) y sistemas relacionados" --> "Validación de ciclo completo (provisión → boleta)"
-  "Validación de ciclo completo (provisión → boleta)" --> "Go-Live modalidad reacondicionados"
+    def["Definición de modalidades reacondicionados"]
+    carga["Carga / selección de equipos"]
+    clasif["Clasificación y reglas comerciales"]
+    act["Actualización en RA (BSCS) y sistemas relacionados"]
+    val["Validación de ciclo completo (provisión → boleta)"]
+    go["Go-Live modalidad reacondicionados"]
+
+    def --> carga
+    carga --> clasif
+    clasif --> act
+    act --> val
+    val --> go

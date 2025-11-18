@@ -1,6 +1,13 @@
 flowchart LR
-  "Canal de ventas" --> "Gestión de equipos reacondicionados"
-  "Gestión de equipos reacondicionados" --> "RA (BSCS)"
-  "Gestión de equipos reacondicionados" --> "MAC"
-  "Gestión de equipos reacondicionados" --> "eBS"
-  "RA (BSCS)" --> "Facturación / Boleta"
+    ventas["Canal de ventas"]
+    gestion["Gestión de equipos reacondicionados"]
+    ra["RA (BSCS)"]
+    mac["MAC"]
+    ebs["eBS"]
+    fact["Facturación / Boleta"]
+
+    ventas --> gestion
+    gestion --> ra
+    gestion --> mac
+    gestion --> ebs
+    ra --> fact
